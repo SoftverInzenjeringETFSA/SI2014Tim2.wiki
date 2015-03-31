@@ -20,7 +20,7 @@
 
 11. **Kada su u pitanju radnici koji pripadaju na dva odjela, da li je za njih potrebno napraviti dva profila ili jedan?** Jedan profil.
 
-12. Kad zaposlenik popuni timesheet, da li biste željeli da dobijate notifikacije na administratorskom nivou koje bi javile da je izvještaj popunjen i da je spreman za validaciju? Ne, neki event koji se dešava nije potreban, ali da se može pregledati i odobriti timesheet to jeste potrebno.
+12. **Kad zaposlenik popuni timesheet, da li biste željeli da dobijate notifikacije na administratorskom nivou koje bi javile da je izvještaj popunjen i da je spreman za validaciju?** Ne, neki event koji se dešava nije potreban, ali da se može pregledati i odobriti timesheet to jeste potrebno.
 
 13. **Standardna forma za timesheet nalaže da zaposlenik unese vrijeme dolaska i odlaska iz firme, ime supervizora, odjel firme u kojem je zaposlen i zadatak na kojem je radio. Da li bi taj oblik timesheet-a bio pogodan za monitoring rada zaposlenika Vaše firme?** Da, mada u principu vrijeme dolaska i odlaska nije bitno. Bitno je vrijeme koje je provedneo na određenom zadatku. Nije bitno kad je došao uposlenik, bitno je da je ispunio sedmični odnosno mjesečni plan, da je ispunio određeni broj sati, odnosno da je broj sati za određeni projekat ispunjen.
 
