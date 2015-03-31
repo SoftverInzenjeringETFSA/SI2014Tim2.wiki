@@ -24,7 +24,7 @@
 
 13. **Standardna forma za timesheet nalaže da zaposlenik unese vrijeme dolaska i odlaska iz firme, ime supervizora, odjel firme u kojem je zaposlen i zadatak na kojem je radio. Da li bi taj oblik timesheet-a bio pogodan za monitoring rada zaposlenika Vaše firme?** Da, mada u principu vrijeme dolaska i odlaska nije bitno. Bitno je vrijeme koje je provedneo na određenom zadatku. Nije bitno kad je došao uposlenik, bitno je da je ispunio sedmični odnosno mjesečni plan, da je ispunio određeni broj sati, odnosno da je broj sati za određeni projekat ispunjen.
 
-14.** Da li sistem treba omogućiti prekovremeni rad bez popunjenog timesheeta i odobrenja od strane poslovođe na administratorskom nivou?** S obzirom da vrijeme kada se nešto radi nije bitno, samim tim ni prekovremeni rad nije bitan.
+14.**Da li sistem treba omogućiti prekovremeni rad bez popunjenog timesheeta i odobrenja od strane poslovođe na administratorskom nivou?** S obzirom da vrijeme kada se nešto radi nije bitno, samim tim ni prekovremeni rad nije bitan.
 
 15. **Kad su u pitanju osnovne funkcionalnosti sistema na nivou zaposlenika, osim standardnih funkcionalnosti unosa i validacije podataka, da li bi Vam još nešto bilo potrebno?** Ne.
 
