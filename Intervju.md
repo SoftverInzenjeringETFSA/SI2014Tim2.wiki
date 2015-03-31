@@ -26,8 +26,8 @@
 
 14.**Da li sistem treba omogućiti prekovremeni rad bez popunjenog timesheeta i odobrenja od strane poslovođe na administratorskom nivou?** S obzirom da vrijeme kada se nešto radi nije bitno, samim tim ni prekovremeni rad nije bitan.
 
-15. Kad su u pitanju osnovne funkcionalnosti sistema na nivou zaposlenika, osim standardnih funkcionalnosti unosa i validacije podataka, da li bi Vam još nešto bilo potrebno? Ne.
+15. **Kad su u pitanju osnovne funkcionalnosti sistema na nivou zaposlenika, osim standardnih funkcionalnosti unosa i validacije podataka, da li bi Vam još nešto bilo potrebno? **Ne.
 
-16. Koliko su zaposlenici Vaše firme vješti prilikom korištenja računara? S obzirom da je software – ska firma poprilično su vješti.
+16. **Koliko su zaposlenici Vaše firme vješti prilikom korištenja računara?** S obzirom da je software – ska firma poprilično su vješti.
 
-17. Postoji li nešto na što biste nas željeli posebno upozoriti, skrenuti nam pažnju, šta je za Vas još krucijalno za novi sistem? Potrebno je da evidentirate jediničnu cijenu rada. Sat developera na određenom projektu ima fiksnu cijenu i na osnovu toga u izvještajima se mogu dobiti cijene, odnosno koliko je novca efektivno potrošeno na tim projektima. Npr., ako je čovjek radio 8 sati na projektu kao developer, a za taj projekat je definisano da developer vrijedi 50 KM sat, znači 8 * 50 je 400KM za tog čovjeka i i to ulazi u ukupnu sumu. Ukoliko postoje dva developera ista im je cijena rada na tom projektu(50 KM). Te cijene bi se određivale na administratorskom nivou.
+17. **Postoji li nešto na što biste nas željeli posebno upozoriti, skrenuti nam pažnju, šta je za Vas još krucijalno za novi sistem?** Potrebno je da evidentirate jediničnu cijenu rada. Sat developera na određenom projektu ima fiksnu cijenu i na osnovu toga u izvještajima se mogu dobiti cijene, odnosno koliko je novca efektivno potrošeno na tim projektima. Npr., ako je čovjek radio 8 sati na projektu kao developer, a za taj projekat je definisano da developer vrijedi 50 KM sat, znači 8 * 50 je 400KM za tog čovjeka i i to ulazi u ukupnu sumu. Ukoliko postoje dva developera ista im je cijena rada na tom projektu(50 KM). Te cijene bi se određivale na administratorskom nivou.
