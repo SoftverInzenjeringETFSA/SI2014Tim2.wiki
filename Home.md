@@ -12,3 +12,9 @@ Na sljedećem linku se nalazi Ponuda:
 
 Na sljedećem linku se nalazi SRS:
 [SRS](https://github.com/SoftverInzenjeringETFSA/SI2014Tim2/blob/master/2015%20SRS.pdf)
+
+Na sljedećem linku se nalazi User Interface Specification:
+[User Interface Specification](https://github.com/SoftverInzenjeringETFSA/SI2014Tim2/blob/master/User%20Interface%20Specification.pdf)
+
+Na sljedećem linku se nalaze dizajn dijagrami:
+[Dizajn dijagrami](https://github.com/SoftverInzenjeringETFSA/SI2014Tim2/blob/master/Dizajn%20Dijagrami.pdf)
