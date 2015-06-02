@@ -19,8 +19,6 @@ Na sljedećem linku se nalazi User Interface Specification:
 Na sljedećem linku se nalaze dizajn dijagrami:
 [Dizajn dijagrami](https://github.com/SoftverInzenjeringETFSA/SI2014Tim2/blob/master/Dizajn%20Dijagrami.pdf)
 
-Na sljedećem linku se nalazi uputstvo za uspostavljanje razvojnog okruženja:
-[Uputstvo za uspostavljanje razvojnog okruženja](https://github.com/SoftverInzenjeringETFSA/SI2014Tim2/blob/master/Uputstvo%20za%20uspostavljanje%20razvojnog%20okru%C5%BEenja.pdf)
+Na sljedećem linku se nalazi .zip fajl sa uputstvom za uspostavljanje razvojnog okruženja i instalacijom Quicksheet - a:
+[Uputstvo i instalacija](https://github.com/SoftverInzenjeringETFSA/SI2014Tim2/blob/master/QuicksheetInstalacijaV2.zip)
 
-Na sljedecem linku se nalazi zipovana instalacija sa uputstvom za instalaciju 
-[Instalacija](https://github.com/SoftverInzenjeringETFSA/SI2014Tim2/blob/4716185ef5afa6b9ffa0ee2a1430464b4c56b361/QuicksheetInstalacija.zip)
